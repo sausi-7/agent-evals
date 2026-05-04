@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+.venv/
+venv/
+env/
+ENV/
+
+.env
+.env.local
+
+# Generated eval outputs
+runs/
+reports/
+*.run.jsonl
+
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# The original PDF is preserved but not committed by default
+evals_trifecta_master_plan.md.pdf
+
+# Long-form content sources (deployed/hosted separately)
+article/
+handbook/

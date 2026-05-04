@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-evals-toolkit"
+version = "0.2.0"
+description = "A small, transparent Python toolkit for evaluating AI agents. Bring your own key — Claude, OpenAI, or Ollama."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Saurabh Singh" }]
+keywords = ["evals", "agents", "llm", "anthropic", "evaluation", "ai"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "pydantic>=2.5",
+  "rapidfuzz>=3.6",
+  "rich>=13.7",
+]
+
+[project.optional-dependencies]
+# Provider extras — install only what you'll use.
+anthropic = ["anthropic>=0.40.0"]
+openai    = ["openai>=1.50.0"]
+ollama    = ["openai>=1.50.0"]   # Ollama uses the OpenAI-compatible client
+all       = ["anthropic>=0.40.0", "openai>=1.50.0"]
+dev       = ["pytest>=8.0", "pytest-asyncio>=0.23", "ruff>=0.4", "anthropic>=0.40.0", "openai>=1.50.0"]
+
+[project.scripts]
+agent-evals = "agent_evals.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/your-handle/agent-evals"
+Article = "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

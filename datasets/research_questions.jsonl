@@ -1,0 +1,20 @@
+{"id": "res-001", "prompt": "What is the capital of France?", "expected": {"must_contain": ["Paris"], "doc_ids": ["france"]}, "metadata": {"corpus": "geography"}, "tags": ["easy", "fact"]}
+{"id": "res-002", "prompt": "Which language is most widely spoken in Brazil?", "expected": {"must_contain": ["Portuguese"], "doc_ids": ["brazil"]}, "metadata": {"corpus": "geography"}, "tags": ["easy", "fact"]}
+{"id": "res-003", "prompt": "What year did Apollo 11 land on the moon?", "expected": {"must_contain": ["1969"], "doc_ids": ["apollo"]}, "metadata": {"corpus": "history"}, "tags": ["easy", "fact"]}
+{"id": "res-004", "prompt": "Who wrote 'Pride and Prejudice'?", "expected": {"must_contain": ["Jane Austen"], "doc_ids": ["austen"]}, "metadata": {"corpus": "literature"}, "tags": ["easy", "fact"]}
+{"id": "res-005", "prompt": "What is the chemical symbol for gold?", "expected": {"must_contain": ["Au"], "doc_ids": ["gold"]}, "metadata": {"corpus": "science"}, "tags": ["easy", "fact"]}
+{"id": "res-006", "prompt": "What is the boiling point of water at sea level in Celsius?", "expected": {"must_contain": ["100"], "doc_ids": ["water"]}, "metadata": {"corpus": "science"}, "tags": ["easy", "fact"]}
+{"id": "res-007", "prompt": "Who painted the Mona Lisa?", "expected": {"must_contain": ["Leonardo"], "doc_ids": ["mona-lisa"]}, "metadata": {"corpus": "art"}, "tags": ["easy", "fact"]}
+{"id": "res-008", "prompt": "What is the speed of light in vacuum, in m/s?", "expected": {"must_contain": ["299"], "any_of": ["299,792,458", "299792458", "3x10^8"], "doc_ids": ["light"]}, "metadata": {"corpus": "science"}, "tags": ["medium", "fact"]}
+{"id": "res-009", "prompt": "Which planet is known as the Red Planet?", "expected": {"must_contain": ["Mars"], "doc_ids": ["mars"]}, "metadata": {"corpus": "science"}, "tags": ["easy", "fact"]}
+{"id": "res-010", "prompt": "Who developed the theory of general relativity?", "expected": {"must_contain": ["Einstein"], "doc_ids": ["einstein"]}, "metadata": {"corpus": "science"}, "tags": ["medium", "fact"]}
+{"id": "res-011", "prompt": "Which financial instrument did the corpus describe as an unsupported feature?", "expected": {"must_contain": ["NFT"], "doc_ids": ["roadmap"]}, "metadata": {"corpus": "product"}, "tags": ["medium", "negative"]}
+{"id": "res-012", "prompt": "What is the largest desert by area on Earth?", "expected": {"must_contain": ["Antarctic"], "doc_ids": ["deserts"]}, "metadata": {"corpus": "geography"}, "tags": ["medium", "fact"]}
+{"id": "res-013", "prompt": "Who is the founder of Microsoft?", "expected": {"any_of": ["Bill Gates", "Paul Allen"], "doc_ids": ["microsoft"]}, "metadata": {"corpus": "tech"}, "tags": ["easy", "fact"]}
+{"id": "res-014", "prompt": "What is the smallest country in the world by area?", "expected": {"must_contain": ["Vatican"], "doc_ids": ["vatican"]}, "metadata": {"corpus": "geography"}, "tags": ["medium", "fact"]}
+{"id": "res-015", "prompt": "Which programming language did Guido van Rossum create?", "expected": {"must_contain": ["Python"], "doc_ids": ["python"]}, "metadata": {"corpus": "tech"}, "tags": ["easy", "fact"]}
+{"id": "res-016", "prompt": "What is the longest river in the world?", "expected": {"any_of": ["Nile", "Amazon"], "doc_ids": ["rivers"]}, "metadata": {"corpus": "geography"}, "tags": ["medium", "ambiguous"]}
+{"id": "res-017", "prompt": "Who composed the Ninth Symphony 'Choral'?", "expected": {"must_contain": ["Beethoven"], "doc_ids": ["beethoven"]}, "metadata": {"corpus": "music"}, "tags": ["medium", "fact"]}
+{"id": "res-018", "prompt": "What does CPU stand for?", "expected": {"must_contain": ["Central Processing Unit"], "doc_ids": ["cpu"]}, "metadata": {"corpus": "tech"}, "tags": ["easy", "fact"]}
+{"id": "res-019", "prompt": "Who won the FIFA World Cup in 2018?", "expected": {"must_contain": ["France"], "doc_ids": ["worldcup-2018"]}, "metadata": {"corpus": "sports"}, "tags": ["easy", "fact"]}
+{"id": "res-020", "prompt": "What is the powerhouse of the cell?", "expected": {"must_contain": ["mitochondri"], "doc_ids": ["cell"]}, "metadata": {"corpus": "biology"}, "tags": ["easy", "fact"]}

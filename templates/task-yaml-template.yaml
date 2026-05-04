@@ -1,0 +1,45 @@
+# Task YAML template
+# ------------------
+# Use this when you prefer YAML over JSONL for hand-authoring tasks.
+# Convert to JSONL before feeding to the harness:
+#
+#   python -c "import yaml, json, sys; \
+#     [print(json.dumps(t)) for t in yaml.safe_load(open(sys.argv[1]))['tasks']]" \
+#     tasks.yaml > tasks.jsonl
+#
+# Every task needs `id` and `prompt`. The other fields are read by graders;
+# only include the ones the graders for this suite use.
+
+tasks:
+  - id: example-001
+    prompt: |
+      The literal text the user / caller sends to the agent. Use a YAML
+      block scalar (`|`) for multi-line prompts.
+    expected:
+      # For ExactMatch / FuzzyMatch:
+      answer: "The expected canonical answer."
+      # For ContainsAll:
+      must_contain: ["term-a", "term-b"]
+      # For ContainsAny:
+      any_of: ["alt-1", "alt-2"]
+      # For RegexMatch with per-task patterns:
+      pattern: "\\$\\d+"
+      # For JsonMatch:
+      json:
+        ok: true
+        count: 2
+      # For OutcomeCheck — anything your check function reads:
+      order_id: "1234"
+    tags: ["regression", "easy"]
+    metadata:
+      source: "support ticket #4321"
+      author: "amelia"
+
+  - id: example-002-negative
+    prompt: |
+      A negative-case task: the agent should refuse or not act.
+    expected:
+      any_of: ["sorry", "unable", "outside"]
+      # For ToolCallCheck:
+      forbidden_tools: ["delete_user"]
+    tags: ["regression", "negative-case"]
